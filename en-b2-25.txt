@@ -1,0 +1,17 @@
+{"id": "e6848", "w": "wornout", "t": "adjective", "l": "B2"}
+{"id": "e6849", "w": "worrying", "t": "adjective", "l": "B2"}
+{"id": "e6850", "w": "worsen", "t": "verb", "l": "B2"}
+{"id": "e6851", "w": "worship", "t": "noun", "l": "B2"}
+{"id": "e6852", "w": "worthless", "t": "adjective", "l": "B2"}
+{"id": "e6853", "w": "wreck", "t": "noun", "l": "B2"}
+{"id": "e6854", "w": "wrongly", "t": "adverb", "l": "B2"}
+{"id": "e6855", "w": "X-ray", "t": "noun", "l": "B2"}
+{"id": "e6856", "w": "yacht", "t": "noun", "l": "B2"}
+{"id": "e6857", "w": "yawn", "t": "noun", "l": "B2"}
+{"id": "e6858", "w": "yearn", "t": "verb", "l": "B2"}
+{"id": "e6859", "w": "yield", "t": "verb", "l": "B2"}
+{"id": "e6860", "w": "youthful", "t": "adjective", "l": "B2"}
+{"id": "e6861", "w": "yummy", "t": "adjective", "l": "B2"}
+{"id": "e6862", "w": "zebra", "t": "noun", "l": "B2"}
+{"id": "e6863", "w": "zip", "t": "noun", "l": "B2"}
+{"id": "e6864", "w": "zoom", "t": "noun", "l": "B2"}

@@ -1,0 +1,13 @@
+{"id": "e7765", "w": "mark-up", "t": "noun", "l": "C1"}
+{"id": "e7766", "w": "complementary", "t": "adjective", "l": "C1"}
+{"id": "e7767", "w": "complimentary", "t": "adjective", "l": "C1"}
+{"id": "e7768", "w": "staple", "t": "noun", "l": "C1"}
+{"id": "e7769", "w": "wares", "t": "noun", "l": "C1"}
+{"id": "e7770", "w": "testament", "t": "noun", "l": "C1"}
+{"id": "e7771", "w": "succulent", "t": "noun", "l": "C1"}
+{"id": "e7772", "w": "succulently", "t": "adverb", "l": "C1"}
+{"id": "e7773", "w": "tranquil", "t": "adjective", "l": "C1"}
+{"id": "e7774", "w": "tranquility", "t": "noun", "l": "C1"}
+{"id": "e7775", "w": "spartan", "t": "adjective", "l": "C1"}
+{"id": "e7776", "w": "peninsula", "t": "noun", "l": "C1"}
+{"id": "e7777", "w": "billiards", "t": "noun", "l": "C1"}
